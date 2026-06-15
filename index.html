@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista de Exercícios JavaScript</title>
+
+<style>
+*{
+header{
+    background:#047857;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+.card button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#10b981;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+.card button:hover{
+    background:#059669;
+}
+    background:#1d4ed8;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Lista de Exercícios JavaScript</h1>
+    <p>Clique em um exercício para executar</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Questão 04</h3>
+        <p>Somatório de dois números</p>
+        <button onclick="q04()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 05</h3>
+        <p>Média de notas</p>
+        <button onclick="q05()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 06</h3>
+        <p>Antecessor e sucessor</p>
+        <button onclick="q06()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 07</h3>
+        <p>Dobro e terça parte</p>
+        <button onclick="q07()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 08</h3>
+        <p>Conversão de medidas</p>
+        <button onclick="q08()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 09</h3>
+        <p>Conversão para dólar</p>
+        <button onclick="q09()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 10</h3>
+        <p>Área da parede</p>
+        <button onclick="q10()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 11</h3>
+        <p>Delta</p>
+        <button onclick="q11()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 12</h3>
+        <p>Desconto de 5%</p>
+        <button onclick="q12()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 13</h3>
+        <p>Aumento de salário</p>
+        <button onclick="q13()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 14</h3>
+        <p>Locadora</p>
+        <button onclick="q14()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 15</h3>
+        <p>Salário mensal</p>
+        <button onclick="q15()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 17</h3>
+        <p>Multa de velocidade</p>
+        <button onclick="q17()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 18</h3>
+        <p>Pode votar?</p>
+        <button onclick="q18()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 19</h3>
+        <p>Aproveitamento</p>
+        <button onclick="q19()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 20</h3>
+        <p>Par ou Ímpar</p>
+        <button onclick="q20()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 21</h3>
+        <p>Ano Bissexto</p>
+        <button onclick="q21()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 22</h3>
+        <p>Alistamento Militar</p>
+        <button onclick="q22()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 23</h3>
+        <p>Promoção Dia da Mulher</p>
+        <button onclick="q23()">Executar</button>
+    </div>
+
+    <div class="card">
+        <h3>Questão 24</h3>
+        <p>Preço da Passagem</p>
+        <button onclick="q24()">Executar</button>
+    </div>
+
+</div>
+
+<script>
+
+function q04(){
+let n1=parseInt(prompt("Primeiro número"));
+let n2=parseInt(prompt("Segundo número"));
+alert("Soma = "+(n1+n2));
+}
+
+function q05(){
+let n1=parseFloat(prompt("Nota 1"));
+let n2=parseFloat(prompt("Nota 2"));
+alert("Média = "+((n1+n2)/2));
+}
+
+function q06(){
+let n=parseInt(prompt("Número"));
+alert("Antecessor: "+(n-1)+"\nSucessor: "+(n+1));
+}
+
+function q07(){
+let n=parseFloat(prompt("Número"));
+alert("Dobro: "+(n*2)+"\nTerça parte: "+(n/3));
+}
+
+function q08(){
+let m=parseFloat(prompt("Metros"));
+alert(
+"Km: "+(m/1000)+
+"\nHm: "+(m/100)+
+"\nDam: "+(m/10)+
+"\nDm: "+(m*10)+
+"\nCm: "+(m*100)+
+"\nMm: "+(m*1000)
+);
+}
+
+function q09(){
+let r=parseFloat(prompt("Reais"));
+alert("Dólares: US$ "+(r/3.45).toFixed(2));
+}
+
+function q10(){
+let l=parseFloat(prompt("Largura"));
+let a=parseFloat(prompt("Altura"));
+let area=l*a;
+alert("Área: "+area+"m²\nTinta: "+(area/2)+" litros");
+}
+
+function q11(){
+let a=parseFloat(prompt("A"));
+let b=parseFloat(prompt("B"));
+let c=parseFloat(prompt("C"));
+alert("Delta = "+((b*b)-(4*a*c)));
+}
+
+function q12(){
+let p=parseFloat(prompt("Preço"));
+alert("Novo preço: R$ "+(p*0.95).toFixed(2));
+}
+
+function q13(){
+let s=parseFloat(prompt("Salário"));
+alert("Novo salário: R$ "+(s*1.15).toFixed(2));
+}
+
+function q14(){
+let dias=parseInt(prompt("Dias"));
+let km=parseFloat(prompt("KM"));
+alert("Total: R$ "+((dias*90)+(km*0.20)).toFixed(2));
+}
+
+function q15(){
+let dias=parseInt(prompt("Dias trabalhados"));
+alert("Salário: R$ "+(dias*8*25).toFixed(2));
+}
+
+function q17(){
+let v=parseFloat(prompt("Velocidade"));
+if(v>80){
+alert("Multa: R$ "+((v-80)*5).toFixed(2));
+}else{
+alert("Sem multa");
+}
+}
+
+function q18(){
+let ano=parseInt(prompt("Ano de nascimento"));
+let idade=2026-ano;
+if(idade>=16){
+alert("Pode votar");
+}else{
+alert("Não pode votar");
+}
+}
+
+function q19(){
+let nome=prompt("Nome");
+let n1=parseFloat(prompt("Nota 1"));
+let n2=parseFloat(prompt("Nota 2"));
+let media=(n1+n2)/2;
+
+if(media>=7){
+alert(nome+" teve bom aproveitamento.\nMédia: "+media);
+}else{
+alert(nome+" não teve bom aproveitamento.\nMédia: "+media);
+}
+}
+
+function q20(){
+let n=parseInt(prompt("Número"));
+if(n%2==0){
+alert("PAR");
+}else{
+alert("ÍMPAR");
+}
+}
+
+function q21(){
+let ano=parseInt(prompt("Ano"));
+if((ano%4==0 && ano%100!=0) || ano%400==0){
+alert("Ano bissexto");
+}else{
+alert("Ano não bissexto");
+}
+}
+
+function q22(){
+let ano=parseInt(prompt("Ano nascimento"));
+let idade=2026-ano;
+
+if(idade<18){
+alert("Faltam "+(18-idade)+" anos");
+}else if(idade==18){
+alert("Hora de se alistar");
+}else{
+alert("Já passaram "+(idade-18)+" anos");
+}
+}
+
+function q23(){
+let nome=prompt("Nome");
+let sexo=prompt("Sexo (M/F)").toUpperCase();
+let valor=parseFloat(prompt("Valor das compras"));
+
+if(sexo=="F"){
+valor=valor*0.87;
+}else{
+valor=valor*0.95;
+}
+
+alert(nome+"\nTotal: R$ "+valor.toFixed(2));
+}
+
+function q24(){
+let km=parseFloat(prompt("Distância em km"));
+let valor;
+
+if(km<=200){
+valor=km*0.50;
+}else{
+valor=km*0.45;
+}
+
+alert("Passagem: R$ "+valor.toFixed(2));
+}
+
+</script>
+
+</body>
+</html>
